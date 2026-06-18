@@ -1,0 +1,6 @@
+{
+  "name": "ReviveHub",
+  "description": "High-fidelity, elegant social media account recovery clinic for Instagram, Facebook, and multiple major social platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
